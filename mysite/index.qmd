@@ -1,0 +1,42 @@
+---
+title: "PyData Kampala"
+format: html
+---
+
+<!-- Hero Section -->
+<div style="background-color:#000047; color:white; padding:40px; text-align:center; border-radius:10px;">
+  <h1 style="font-size:36px; font-weight:bold; margin-bottom:10px;">PyData Kampala</h1>
+  <p style="font-size:18px; margin-top:0;">Live updates, constituency breakdowns, and visual insights</p>
+</div>
+
+<!-- Key Metrics -->
+<div class="key-metrics">
+  <div>
+    <h2>Total Votes</h2>
+    <p>3,200,000</p>
+  </div>
+  <div>
+    <h2>Turnout</h2>
+    <p>78%</p>
+  </div>
+  <div>
+    <h2>Leading Party</h2>
+    <p>Party A</p>
+  </div>
+  <div>
+    <h2>Constituencies Reported</h2>
+    <p>120/146</p>
+  </div>
+</div>
+
+<!-- Charts Placeholder -->
+<div style="margin-top:40px;">
+  <h2 style="font-size:24px; font-weight:bold; margin-bottom:10px;">Vote Share by Party</h2>
+  <img src="https://dummyimage.com/600x400/000/fff" style="width:100%; border-radius:10px;" alt="Vote Share Chart">
+</div>
+
+<!-- Map Placeholder -->
+<div style="margin-top:40px;">
+  <h2 style="font-size:24px; font-weight:bold; margin-bottom:10px;">Constituency Results Map</h2>
+  <img src="https://dummyimage.com/600x400/000/fff" style="width:100%; border-radius:10px;" alt="Constituency Map">
+</div>

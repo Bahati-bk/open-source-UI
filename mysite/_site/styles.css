@@ -1,0 +1,198 @@
+
+
+/* Full website background */
+body, .site-body, .content {
+  background: #000047; /* Navy blue */
+  /*background: linear-gradient(to right, #E54D24, #DDB249);  Teal */
+  color: #FFFFFF; /* White text */
+}
+
+/* Target the sidebar container fully */
+.sidebar {
+  background: #000047; /* Navy blue */
+  color: #FFFFFF;             /* Coral text */
+  border-radius: 15px;        /* Rounded edges */
+  padding: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3); /* Shadow */
+  height: 100vh;              /* Full viewport height */
+  position: fixed;            /* Keep sidebar attached to left */
+  top: 0;
+  left: 0;
+  width: 250px; 
+  overflow-y: auto;           /* Scroll if content is long */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2); /* subtle shadow */
+  z-index: 1000;              /* Make sure it sits above main content */
+}
+
+/* Adjust main content so it doesn’t overlap sidebar */
+.site-body {
+  margin-left: 300px; /* width + padding of sidebar */
+  background: #000047; /* Optional: same as sidebar for full page */
+  padding: 20px;
+}
+
+/*body {
+    background: linear-gradient(to right, #E54D24, #DDB249);
+    min-height: 100vh;    /* Ensure it covers full viewport *
+    margin: 0;
+    font-family: sans-serif; /* Optional /
+}
+*/
+
+
+/* Push content to the right of the sidebar */
+.site-container, 
+.content {
+  margin-left: 20px;    /* Sidebar width + small gap */
+  padding: 20px;         /* Optional spacing */
+}
+
+
+/* Sidebar links */
+.sidebar a {
+  display: block;                /* Makes them full-width like buttons */
+  width: 100%;
+  margin: 0;
+  padding: 12px 20px;            /* Add vertical + horizontal space */
+  background: #000047;      /* Navy blue background */
+  color: #FFFFFF;                /* Coral text */
+  text-decoration: none;          /* Remove underline */
+  border-radius: 10px;            /* Rounded corners */
+  transition: all 0.3s ease;      /* Smooth hover effect */
+  font-weight: bold;              /* Optional: bold text */
+  text-align: center;             /* Center text */
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+/* Sidebar links hover */
+.sidebar a:hover {
+  transform: scale(1.05);         /* Slightly larger */
+  background-color: #009999;      /* Lighter teal on hover */
+  color: #FFFFFF;                 /* Optional: white text on hover */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); /* Optional shadow */
+}
+
+.sidebar a.active {
+    background-color: #FFFFFF;     /* Coral background for active link */
+    color: #000047;                /* White text */
+}
+.sidebar a.active:hover {
+    background-color: #FF6F61;     /* Keep coral on hover */
+    color: #FFFFFF;
+                }                /* Keep white text */
+
+/* Buttons */
+.btn-primary {
+  background-color: #FFFFFF; /* Coral */
+  border-color: #FFFFFF;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: #008080; /* White hover for contrast */
+  color: #FFFFFF;
+  border-color: #FFFFFF;
+}
+
+/* Body links */
+a {
+  color: #FFFFFF;
+}
+
+a:hover {
+  color: #008080;
+  text-decoration: underline;
+}
+
+/* Code blocks */
+pre, code {
+  background-color: #000047; /* Slightly darker teal */
+  color: #ffffff;             /* White code text */
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* ===========================
+   Sidebar Search Input
+=========================== */
+
+/* Input field styling */
+.sidebar .search input {
+    padding: 10px 15px;
+    border-radius: 12px;           /* Rounded edges */
+    border: 1px solid #008080;      /* Teal border */
+    font-size: 16px;
+    width: 100%;                    /* Full width of sidebar */
+    max-width: 220px;               /* Prevent it from being too wide on large screens */
+    box-sizing: border-box;         /* Include padding in width */
+    transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Input focus effect */
+.sidebar .search input:focus {
+    outline: none;
+    box-shadow: 0 0 5px #FFFFFF;    /* Coral glow */
+    border-color: #FFFFFF;        /* Lighter border */
+}
+
+/* Search button styling */
+.sidebar .search button {
+    background-color: #FFFFFF;     /* Coral background */
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 5px;              /* Space between input and button */
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Button hover effect */
+.sidebar .search button:hover {
+    background-color: #FFFFFF;     /* Darker coral */
+    transform: scale(1.05);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .sidebar .search input {
+        max-width: 150px;           /* Smaller on mobile */
+    }
+
+    .sidebar .search button {
+        padding: 8px 12px;
+        font-size: 14px;
+    }
+}
+
+.key-metrics {
+  display: flex;
+  flex-wrap: wrap;          /* allow items to wrap to next line */
+  gap: 20px;                /* space between items */
+  justify-content: center;  /* center items horizontally */
+}
+
+.key-metrics > div {
+  flex: 1 1 150px;          /* grow/shrink, base width 150px */
+  aspect-ratio: 1 / 1;      /* keep square shape */
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  text-align: center;
+  min-width: 120px;         /* prevent items from getting too small */
+  max-width: 200px;         /* optional max width */
+}
+.key-metrics h3 {
+  margin: 0;
+  font-size: 1.5em;
+  color: #000047;           /* Navy blue text */
+}
+.key-metrics p {
+  margin: 5px 0 0;
+  font-size: 1em;
+  color: #333;              /* Dark gray text */
+} 

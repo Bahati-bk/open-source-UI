@@ -1,0 +1,61 @@
+project:
+  type: website
+
+website:
+  title: "PyData Kampala"
+  sidebar: 
+    style: docked
+    width: 300px
+    position: left
+    background: "#000047"
+    text-color: "#FFFFFF"
+    border-radius: 15px
+    padding: 10px
+    overflow: hidden
+    search: true
+    contents: 
+      - href: index.qmd
+        text: Home
+      - href: national_results.qmd
+        text: National Results
+      - href: by_region.qmd
+        text: By Region
+      - href: by_district.qmd
+        text: By District
+      - href: by_county.qmd
+        text: By County
+      - href: by_sub-county.qmd
+        text: By Sub-County
+      - href: by_parish.qmd
+        text: By Parish
+      - href: by_polling_station.qmd
+        text: By Polling Station
+      - href: about.qmd
+        text: About
+  favicon: icon.jpg
+  
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    theme-variables:
+      primary: "##000047"         # Coral (buttons, links, highlights)
+      secondary: "#000047"       # Coral
+      success: "#FF6F61"         # Coral
+      info: "#FF6F61"            # Coral
+      warning: "#FF6F61"         # Coral
+      danger: "#FF6F61"          # Coral
+      body-bg: "#000047"         # Teal background
+      text-color: "#FFFFFF"      # White text for contrast
+      link-color: "#FF6F61"      # Coral links
+      sidebar-bg: "##000047"      # navy blue sidebar
+      sidebar-text-color: "#FFFFFF" # Coral sidebar text
+    css: styles.css
+    toc: true
+    #include-in-header: 
+    #  - text: |
+    #      <script src="https://cdn.tailwindcss.com"></script>
+
+
+

@@ -1,0 +1,29 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "PyData Kampala",
+    "section": "",
+    "text": "PyData Kampala\n\n\nLive updates, constituency breakdowns, and visual insights\n\n\n\n\n\n&lt;h2&gt;Total Votes&lt;/h2&gt;\n&lt;p&gt;3,200,000&lt;/p&gt;\n\n\n&lt;h2&gt;Turnout&lt;/h2&gt;\n&lt;p&gt;78%&lt;/p&gt;\n\n\n&lt;h2&gt;Leading Party&lt;/h2&gt;\n&lt;p&gt;Party A&lt;/p&gt;\n\n\n&lt;h2&gt;Constituencies Reported&lt;/h2&gt;\n&lt;p&gt;120/146&lt;/p&gt;\n\n\n\n\n\nVote Share by Party\n\n\n\n\n\n\nConstituency Results Map",
+    "crumbs": [
+      "Home"
+    ]
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "index.html#hero-section",
+    "href": "index.html#hero-section",
+    "title": "Election Results",
+    "section": "",
+    "text": "&lt;!-- Candidate Cards --&gt;\n&lt;div class=\"grid grid-cols-1 md:grid-cols-3 gap-6\"&gt;\n  \n  &lt;!-- Leading Candidate --&gt;\n  &lt;div class=\"bg-white rounded-2xl shadow-lg p-6 border-2 border-[#FF6F61] transform scale-105\"&gt;\n    &lt;div class=\"flex items-center gap-4\"&gt;\n      &lt;img src=\"candidate1.jpg\" alt=\"Candidate\" class=\"w-16 h-16 rounded-full object-cover\"&gt;\n      &lt;div&gt;\n        &lt;h3 class=\"text-xl font-bold\"&gt;Jane Doe&lt;/h3&gt;\n        &lt;p class=\"text-sm text-gray-500\"&gt;Party A&lt;/p&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n    &lt;div class=\"mt-4\"&gt;\n      &lt;p class=\"font-semibold\"&gt;1,234,567 votes (52%)&lt;/p&gt;\n      &lt;div class=\"w-full bg-gray-200 rounded-full h-3 mt-2\"&gt;\n        &lt;div class=\"bg-[#FF6F61] h-3 rounded-full\" style=\"width:52%\"&gt;&lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n\n  &lt;!-- Candidate 2 --&gt;\n  &lt;div class=\"bg-white rounded-2xl shadow p-6\"&gt;\n    &lt;div class=\"flex items-center gap-4\"&gt;\n      &lt;img src=\"candidate2.jpg\" alt=\"Candidate\" class=\"w-16 h-16 rounded-full object-cover\"&gt;\n      &lt;div&gt;\n        &lt;h3 class=\"text-lg font-semibold\"&gt;John Smith&lt;/h3&gt;\n        &lt;p class=\"text-sm text-gray-500\"&gt;Party B&lt;/p&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n    &lt;div class=\"mt-4\"&gt;\n      &lt;p class=\"font-semibold\"&gt;987,654 votes (42%)&lt;/p&gt;\n      &lt;div class=\"w-full bg-gray-200 rounded-full h-3 mt-2\"&gt;\n        &lt;div class=\"bg-teal-600 h-3 rounded-full\" style=\"width:42%\"&gt;&lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n\n  &lt;!-- Candidate 3 --&gt;\n  &lt;div class=\"bg-white rounded-2xl shadow p-6\"&gt;\n    &lt;div class=\"flex items-center gap-4\"&gt;\n      &lt;img src=\"candidate3.jpg\" alt=\"Candidate\" class=\"w-16 h-16 rounded-full object-cover\"&gt;\n      &lt;div&gt;\n        &lt;h3 class=\"text-lg font-semibold\"&gt;Alice Brown&lt;/h3&gt;\n        &lt;p class=\"text-sm text-gray-500\"&gt;Party C&lt;/p&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n    &lt;div class=\"mt-4\"&gt;\n      &lt;p class=\"font-semibold\"&gt;123,456 votes (6%)&lt;/p&gt;\n      &lt;div class=\"w-full bg-gray-200 rounded-full h-3 mt-2\"&gt;\n        &lt;div class=\"bg-green-600 h-3 rounded-full\" style=\"width:6%\"&gt;&lt;/div&gt;\n      &lt;/div&gt;\n    &lt;/div&gt;\n  &lt;/div&gt;\n&lt;/div&gt;\n\n&lt;!-- Quick Stats Bar --&gt;\n&lt;div class=\"grid grid-cols-1 md:grid-cols-3 gap-6 mt-8 text-center\"&gt;\n  &lt;div class=\"bg-white rounded-xl shadow p-6\"&gt;\n    &lt;h4 class=\"text-xl font-bold\"&gt;2,345,677&lt;/h4&gt;\n    &lt;p class=\"text-gray-500\"&gt;Total Votes Cast&lt;/p&gt;\n  &lt;/div&gt;\n  &lt;div class=\"bg-white rounded-xl shadow p-6\"&gt;\n    &lt;h4 class=\"text-xl font-bold\"&gt;67%&lt;/h4&gt;\n    &lt;p class=\"text-gray-500\"&gt;Turnout&lt;/p&gt;\n  &lt;/div&gt;\n  &lt;div class=\"bg-white rounded-xl shadow p-6\"&gt;\n    &lt;h4 class=\"text-xl font-bold\"&gt;123 / 200&lt;/h4&gt;\n    &lt;p class=\"text-gray-500\"&gt;Seats Declared&lt;/p&gt;\n  &lt;/div&gt;\n&lt;/div&gt;",
+    "crumbs": [
+      "Home"
+    ]
+  }
+]
